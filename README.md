@@ -26,4 +26,3 @@ This repository delivers an **end-to-end commercial analytics pipeline** tailore
 
 ---
 
-## Solution Architecture
